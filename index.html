@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio Responsivo</title>
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/grid.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-container">
+          <a href="#" class="nav-logo">Portfólio</a>
+          <ul class="nav-menu">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li class="nav-dropdown">
+              <a href="#projetos" class="nav-dropdown-toggle">
+                Projetos
+                <svg
+                  class="dropdown-icon"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 12 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M2.5 4.5L6 8L9.5 4.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <ul class="nav-dropdown-menu">
+                <li><a href="#projeto-web">Projetos Web</a></li>
+                <li><a href="#projeto-mobile">Projetos Mobile</a></li>
+                <li><a href="#projeto-design">Design</a></li>
+                <li><a href="#projeto-outros">Outros</a></li>
+              </ul>
+            </li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+          <button
+            class="nav-mobile-toggle"
+            aria-label="Menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section id="inicio" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Olá, sou um Desenvolvedor</h1>
+            <p>Criação de interfaces web modernas e responsivas</p>
+            <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="about">
+        <div class="container">
+          <div class="grid">
+            <div class="grid-col-8 grid-col-md-12">
+              <h2>Sobre Mim</h2>
+              <p>
+                Desenvolvedor frontend apaixonado por criar experiências
+                digitais únicas. Especializado em HTML, CSS, JavaScript e
+                frameworks modernos.
+              </p>
+              <div class="skills">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Responsive Design</span>
+              </div>
+            </div>
+            <div class="grid-col-4 grid-col-md-12">
+              <img
+                src="assets/images/profile.png"
+                alt="Foto do perfil"
+                class="about-image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="projects">
+        <div class="container">
+          <h2>Meus Projetos</h2>
+          <div class="grid">
+            <div class="grid-col-6 grid-col-lg-12">
+              <div class="card">
+                <img
+                  src="assets/images/project1.png"
+                  alt="Projeto 1"
+                  class="card-image"
+                />
+                <div class="card-content">
+                  <h3 class="card-title">Projeto 1</h3>
+                  <p class="card-description">
+                    Descrição do projeto desenvolvido com tecnologias modernas.
+                  </p>
+                  <div class="card-tags">
+                    <span class="badge">HTML</span>
+                    <span class="badge">CSS</span>
+                    <span class="badge">JS</span>
+                  </div>
+                  <a href="#" class="btn btn-secondary">Ver Detalhes</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid-col-6 grid-col-lg-12">
+              <div class="card">
+                <img
+                  src="assets/images/project2.png"
+                  alt="Projeto 2"
+                  class="card-image"
+                />
+                <div class="card-content">
+                  <h3 class="card-title">Projeto 2</h3>
+                  <p class="card-description">
+                    Outro projeto incrível mostrando habilidades técnicas.
+                  </p>
+                  <div class="card-tags">
+                    <span class="badge">React</span>
+                    <span class="badge">Node.js</span>
+                  </div>
+                  <a href="#" class="btn btn-secondary">Ver Detalhes</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="contact">
+        <div class="container">
+          <h2>Entre em Contato</h2>
+          <div class="grid">
+            <div class="grid-col-8 grid-col-md-12">
+              <form class="contact-form">
+                <div class="form-group">
+                  <label for="name">Nome</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">E-mail</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                  <label for="message">Mensagem</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Enviar Mensagem
+                </button>
+              </form>
+            </div>
+            <div class="grid-col-4 grid-col-md-12">
+              <div class="contact-info">
+                <h3>Informações de Contato</h3>
+                <p>E-mail: contato@exemplo.com</p>
+                <p>Telefone: (11) 9999-9999</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 Portfólio. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Navegação Mobile - Menu Hambúrguer
+      const mobileToggle = document.querySelector(".nav-mobile-toggle");
+      const navMenu = document.querySelector(".nav-menu");
+
+      mobileToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        mobileToggle.classList.toggle("active");
+        const isExpanded =
+          mobileToggle.getAttribute("aria-expanded") === "true";
+        mobileToggle.setAttribute("aria-expanded", !isExpanded);
+      });
+
+      // Dropdown Menu
+      const dropdownToggle = document.querySelector(".nav-dropdown-toggle");
+      const dropdown = document.querySelector(".nav-dropdown");
+
+      dropdownToggle.addEventListener("click", (e) => {
+        e.preventDefault();
+        dropdown.classList.toggle("active");
+      });
+
+      // Fechar dropdown ao clicar fora
+      document.addEventListener("click", (e) => {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove("active");
+        }
+      });
+
+      // Fechar menu mobile ao clicar em um link
+      const navLinks = document.querySelectorAll(".nav-menu a");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+          mobileToggle.classList.remove("active");
+          mobileToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Fechar dropdown menu mobile ao clicar em um submenu item
+      const dropdownLinks = document.querySelectorAll(".nav-dropdown-menu a");
+      dropdownLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          dropdown.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
